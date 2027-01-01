@@ -14,6 +14,14 @@ For small teams that get leads from a form, a trial or an inbox, and answer them
 - **Knowledge:** Three pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that tells you who to write to first.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Ideal customer](../knowledge/ideal-customer.md)**: Before choosing what to write about, who to contact, or which lead or customer matters most
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Where leads arrive** (Read): such as an inbox, a website form, a sign-up list or HubSpot, to see who's new

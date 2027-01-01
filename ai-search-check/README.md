@@ -14,6 +14,13 @@ For small teams whose customers now ask an AI assistant before they ask anyone e
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that starts with what to correct.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Competitors](../knowledge/competitors.md)**: Before judging what a competitor did, or how this business compares
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **AI assistants to ask** (Ask questions): such as ChatGPT, Gemini or Perplexity, through a browser your agent can use or a connection to them

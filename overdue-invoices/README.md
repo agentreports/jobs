@@ -14,6 +14,13 @@ For businesses that invoice customers and put off chasing the late ones. Every T
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that shows what's owed and what to do about it.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Invoicing tool** (Read): such as QuickBooks, Xero or Stripe, to see what's overdue

@@ -14,6 +14,13 @@ For small teams that people look up before they buy, when reviews go unanswered 
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that starts with the reviews that need care.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Your review pages** (Read): such as Google or a review site for your trade, to read what people wrote

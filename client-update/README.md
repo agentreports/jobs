@@ -4,7 +4,7 @@ A short update for each client, drafted every week and waiting for your yes.
 
 For agencies, studios and consultants who owe several clients an update and run out of week. Every Monday morning your agent reads each client's project, files and messages, and drafts a short email on what got done, what's next and what you need from them. You approve each one before it goes out, and it asks you when a date is at risk or two sources disagree.
 
-![A sample report](https://agentreports.app/og.png?s=e5e316c7d7e812343afc&t=Client+update&v=3)
+![A sample report](https://agentreports.app/og.png?s=e5e316c7d7e812343afc&t=Client+update&v=4)
 
 **[Add to Agent Reports](https://agentreports.app/add/client-update)** · free
 
@@ -13,6 +13,13 @@ For agencies, studios and consultants who owe several clients an update and run 
 - **Instructions:** How your agent reads the week's work and turns it into one short email for each client.
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that gets every client update out of the way.
+
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Clients](../knowledge/clients.md)**: Before writing to a client, or judging whether work is on track or included
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
 
 ## What the agent needs
 

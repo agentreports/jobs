@@ -14,6 +14,14 @@ For small businesses with customers who pay every month or year, where someone u
 - **Knowledge:** Three pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page on who to talk to this week.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Support answers](../knowledge/support-answers.md)**: Before drafting a reply to a customer, or deciding whether a request needs a person
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Billing tool** (Read): such as Stripe or QuickBooks, to see payments, plans and who cancelled

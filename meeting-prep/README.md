@@ -14,6 +14,14 @@ For owners and small sales teams who walk into meetings trying to remember what 
 - **Knowledge:** Three pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page to read before your first meeting.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Ideal customer](../knowledge/ideal-customer.md)**: Before choosing what to write about, who to contact, or which lead or customer matters most
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Calendar** (Read): such as Google Calendar or Outlook, to see who you're meeting and when

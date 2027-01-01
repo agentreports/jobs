@@ -14,6 +14,12 @@ For owners who start the day in their inbox and find out at 2:00 what was due at
 - **Knowledge:** One page about your business that you fill in once and other jobs can use.
 - **Report template:** One page you can read before your first meeting.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Calendar** (Read): such as Google Calendar or Outlook, for the day's plan and its clashes

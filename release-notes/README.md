@@ -14,6 +14,13 @@ For software teams that ship often and never get around to telling customers. Ev
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page with the note as customers will read it.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Code repository** (Read): such as GitHub or GitLab, to see what changed and when it was released

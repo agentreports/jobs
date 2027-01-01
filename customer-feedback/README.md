@@ -14,6 +14,14 @@ For software teams whose feedback is spread across an inbox, a form and somebody
 - **Knowledge:** Three pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page on what customers want most, and what to do about it.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Ideal customer](../knowledge/ideal-customer.md)**: Before choosing what to write about, who to contact, or which lead or customer matters most
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Support inbox or feedback form** (Read and draft): such as Gmail, Help Scout or a survey tool, to read what people ask for and save notes to them as drafts. Add sending if you want approved notes sent for you

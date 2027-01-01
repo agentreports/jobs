@@ -14,6 +14,13 @@ For owners whose inbox fills faster than they can answer it. Each weekday mornin
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that replaces your first hour in the inbox.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Email** (Read and draft): such as Gmail or Outlook, to read what's new and save draft replies. Add sending if you want approved replies sent for you

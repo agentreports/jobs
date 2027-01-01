@@ -14,6 +14,12 @@ For software teams and online shops with nobody testing full time, where a broke
 - **Knowledge:** One page about your business that you fill in once and other jobs can use.
 - **Report template:** One page that says whether new customers can get through.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Web browser** (Use): one your agent can open by itself, to press the buttons and fill in the form

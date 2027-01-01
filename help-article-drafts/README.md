@@ -14,6 +14,14 @@ For small teams that answer the same questions by email every week and never get
 - **Knowledge:** Three pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page with each article written out, ready to approve.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Support answers](../knowledge/support-answers.md)**: Before drafting a reply to a customer, or deciding whether a request needs a person
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Support inbox** (Read): such as a shared Gmail address, Help Scout or Zendesk, to see what people ask and what your team answers

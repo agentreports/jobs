@@ -14,6 +14,13 @@ For small teams whose customers compare them with a few others, when nobody has 
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that starts with what needs a response.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Competitors](../knowledge/competitors.md)**: Before judging what a competitor did, or how this business compares
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+
 ## What the agent needs
 
 - **Your competitors' websites** (Read): to read their public pages, as any visitor can

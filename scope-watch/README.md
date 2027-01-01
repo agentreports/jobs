@@ -14,6 +14,13 @@ For agencies, freelancers and consultants who say yes to small extras until a fi
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page on what clients asked for and what it costs you.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Clients](../knowledge/clients.md)**: Before writing to a client, or judging whether work is on track or included
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Signed agreements** (Read): such as contracts or proposals in Google Drive or Dropbox, to see what each client agreed to

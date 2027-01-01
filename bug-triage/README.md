@@ -14,6 +14,13 @@ For software teams without a tester, where bugs arrive by email, in the task tra
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that says what to fix today.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[About the business](../knowledge/about-the-business.md)**: Before writing anything for customers, or judging what matters to this business
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Task tracker** (Read and update bugs): such as Linear, Jira or GitHub issues, to read new bugs and write down what you decide

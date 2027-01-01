@@ -14,6 +14,13 @@ For agencies, bookkeepers and consultants whose new work can't start until the c
 - **Knowledge:** Two pages about your business that you fill in once and other jobs can use.
 - **Report template:** One page that gets every new client to the start line.
 
+## Knowledge
+
+The pages this job reads, and when. Other jobs in this library use the same copies.
+
+- **[Clients](../knowledge/clients.md)**: Before writing to a client, or judging whether work is on track or included
+- **[Brand voice](../knowledge/brand-voice.md)**: Before writing anything customers or the public will read
+
 ## What the agent needs
 
 - **Client inbox** (Read and draft): such as Gmail or Outlook, to see what clients sent and to save drafts. Add sending if you want approved messages sent for you
