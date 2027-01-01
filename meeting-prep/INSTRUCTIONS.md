@@ -107,7 +107,16 @@ Picking an option whose message is shown is a yes to that message.
 
 ### `meetings`
 
-One page for each meeting, in order of time. Start each with a heading: the time, then the person and business. Then these parts as one bulleted list, one bullet for each part, starting with its name in bold. Put several facts or questions one after another in the same bullet, because reports don't show a list inside a list. Leave out a part when there's nothing true to put in it.
+One page for each meeting, in order of time. Start each with a heading: the time, then the person and business. Then these parts as one bulleted list, one bullet for each part, starting with its name in bold. Leave out a part when there's nothing true to put in it.
+
+A part with one fact stays on one line. When it has two or more people, facts or questions, leave the rest of its line empty and give each its own bullet below, indented two spaces:
+
+```
+- **Get from it:** Dr. Shah has picked a start date.
+- **Ask:**
+  - Who answers the phone when the front desk is at lunch?
+  - What has to be true before you'd switch?
+```
 
 1. **Why you're meeting:** one sentence.
 2. **Who's there:** each person, their role, and whether they decide. Say who's new to you.

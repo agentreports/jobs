@@ -30,4 +30,4 @@ The pages this job reads, and when. Other jobs in this library use the same copi
 
 `INSTRUCTIONS.md` is the core file: give it to your agent as a skill. The report template, schedule and the rest of the job live in Agent Reports.
 
-Version 1. Openly licensed (MIT).
+Version 2. Openly licensed (MIT).
