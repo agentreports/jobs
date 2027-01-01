@@ -118,9 +118,11 @@ Say: "This job reads three knowledge items. I've drafted each one from what I fo
 
 Draft each one from their past replies and website. Show what you wrote, in full for policies and prices, and by topic for the rest. Ask about the gaps together, in one short list they can answer or skip. Take their changes, then save. When an item is already filled in from another job, check that it still fits and move on. Leave any line they can't answer as "To fill in": the agent asks instead of guessing. When they correct something their website gets wrong, save their answer and suggest they fix the page.
 
+When `list_workspaces` shows more than one workspace, say: "These pages are shared by every workspace in your account. Do these facts fit all of them?" If some don't, save only what fits everywhere. Put the rest in this job's `INSTRUCTIONS.md`, under a new setting called "Facts for this workspace".
+
 - **Support answers** matters most. Fill in the policies and the five to ten questions customers ask most, each with the answer the team gives.
 - **About the business:** what they sell, the prices, working hours, and who handles what.
-- **Brand voice:** two or three real replies they like, with customers' names taken out, and the name to sign replies with. When several people answer, ask whose name to use.
+- **Brand voice:** two or three real replies they like, with customers' names taken out, and the name to sign replies with. When several people answer, ask whose name to use, and save it under "How we open and close". The job reads it only from there.
 
 ## The finish
 
